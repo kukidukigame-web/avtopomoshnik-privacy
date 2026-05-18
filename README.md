@@ -1,0 +1,2 @@
+# avtopomoshnik-privacy
+Privacy policy
